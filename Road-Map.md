@@ -2,11 +2,9 @@
 
 
 ## package infrastructure
-* documentation
-* automatic tests
-
-+ [ ] add comments and function descriptions to code
++ [ ] documentation
++ [ ] automatic tests
 + [ ] write faster implementation of ssi_cov
-+ [ ] publish on pypi
 + [ ] description of example
-+ [ ] ...
++ [ ] implement methods from papers
++ [ ] add smoothing option to peak picking
